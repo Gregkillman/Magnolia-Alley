@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Magnolia Alley</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="text-slate-800 bg-white">
+  <!-- Site header and primary navigation -->
+  <header class="border-b border-slate-200">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between"
+      aria-label="Main Navigation">
+      <!-- Brand/logo link -->
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="inline-block w-8 h-8 rounded-full bg-purple-600"></span>
+        <span class="font-semibold text-xl tracking-tight">Magnolia Alley</span>
+      </a>
+      <!-- Main page links -->
+      <ul class="hidden md:flex items-center gap-6">
+        <li><a class="hover:text-rose-700 transition" href="index.html">Home</a></li>
+        <li><a class="hover:text-rose-700 transition" href="catalog.html">Catalog</a></li>
+        <li><a class="text-rose-700 font-medium" href="about.html">About</a></li>
+        <li><a class="hover:text-rose-700 transition" href="contact.html">Contact</a></li>
+      </ul>
+      <!-- Desktop call-to-action button -->
+      <a href="contact.html"
+        class="hidden md:inline-block bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-full font-semibold transition">Book
+        Now</a>
+      <!-- Mobile menu placeholder (no JS menu behavior yet) -->
+      <button class="md:hidden p-2 text-slate-600" aria-label="Simple menu note">Menu</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About page hero and story section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <header class="mb-10 text-center">
+        <h1 class="text-3xl font-bold">Our Story</h1>
+        <p class="mt-2 text-slate-600">Rooted in Southern charm, crafted for modern beauty.</p>
+      </header>
+
+      <!-- Story image and long-form brand narrative -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <img class="w-full h-80 object-cover rounded-2xl shadow"
+          src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop"
+          alt="Cozy salon interior with plants and mirrors" />
+        <article>
+          <h2 class="text-2xl font-semibold">Where care meets craft</h2>
+          <p class="mt-4 text-slate-700">Magnolia Alley began as a sunlit studio tucked behind blooming magnolias.
+            Today, we’re a full-service salon devoted to healthy hair, thoughtful styling, and a guest experience that
+            feels like home. Our stylists balance technique with intuition—listening before we cut, treating before we
+            color, and educating every step of the way.</p>
+          <p class="mt-4 text-slate-700">We believe beauty should be effortless and sustainable. From our clean product
+            lines to our water-wise practices, we’re committed to choices that support you and the planet.</p>
+        </article>
+      </div>
+
+      <!-- Mission, values, and team highlight cards -->
+      <section class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="p-6 rounded-2xl border shadow-sm">
+          <h3 class="font-semibold">Our Mission</h3>
+          <p class="mt-2 text-slate-700">Empower every guest to wear their hair with confidence through gentle products
+            and expert guidance.</p>
+        </article>
+        <article class="p-6 rounded-2xl border shadow-sm">
+          <h3 class="font-semibold">Our Values</h3>
+          <p class="mt-2 text-slate-700">Kindness, craftsmanship, and integrity—inside the chair and out.</p>
+        </article>
+        <article class="p-6 rounded-2xl border shadow-sm">
+          <h3 class="font-semibold">Our Team</h3>
+          <p class="mt-2 text-slate-700">A collective of colorists and cutters who learn, share, and grow together.</p>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer with newsletter, location, and social links -->
+  <footer class="bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+      <!-- Newsletter sign-up form -->
+      <section aria-labelledby="newsletter-title">
+        <h3 id="newsletter-title" class="text-xl font-semibold">Join our newsletter</h3>
+        <p class="text-slate-600 mt-1">Exclusive offers, new arrivals, and salon tips.</p>
+        <form class="mt-4 flex gap-2" action="#" method="post">
+          <label for="email3" class="sr-only">Email address</label>
+          <input id="email3" name="email" type="email" required placeholder="you@example.com"
+            class="w-full md:w-auto flex-1 rounded-full border-slate-300 focus:border-purple-600 focus:ring-purple-600" />
+          <button class="bg-purple-600 hover:bg-purple-700 text-white font-semibold px-5 py-2 rounded-full transition"
+            type="submit">Subscribe</button>
+        </form>
+      </section>
+
+      <section>
+        <!-- Salon address and business hours -->
+        <h4 class="font-semibold">Visit Us</h4>
+        <p class="text-slate-600 mt-2">2641 Executive Place<br />Biloxi, MS 39531</p>
+        <p class="text-slate-600 mt-2">Tue–Sat: 9am–7pm</p>
+      </section>
+
+      <section>
+        <!-- Social media profile links -->
+        <h4 class="font-semibold">Follow</h4>
+        <div class="mt-3 flex items-center gap-4 text-slate-600">
+          <a class="hover:text-rose-700" aria-label="Instagram" href="https://instagram.com" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+          <a class="hover:text-rose-700" aria-label="Facebook" href="https://facebook.com" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i></a>
+          <a class="hover:text-rose-700" aria-label="TikTok" href="https://tiktok.com" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </section>
+    </div>
+    <div class="text-center text-slate-500 text-sm py-6 border-t border-slate-200">© 20ey.26 Magnolia All All rights
+      reserved.</div>
+  </footer>
+</body>
+
+</html>
